@@ -1,0 +1,6 @@
+{
+	"menu_jukebox_payday_the_heist_old_menu_music": "PAYDAY: The Heist - Old Menu Music",
+	"menu_jukebox_screen_payday_the_heist_old_menu_music": "PAYDAY: The Heist - Old Menu Music",
+	"menu_jukebox_payday_the_heist_old_lobby_music": "PAYDAY: The Heist - Old Lobby Music",
+	"menu_jukebox_screen_payday_the_heist_old_lobby_music": "PAYDAY: The Heist - Old Lobby Music"
+}
